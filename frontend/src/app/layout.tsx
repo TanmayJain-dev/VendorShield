@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import './globals.css';
 import Link from 'next/link';
 import { ShieldCheck, UploadCloud, Layers, Cpu } from 'lucide-react';
@@ -67,6 +68,7 @@ export default function RootLayout({
         <footer className="border-t border-slate-800/60 py-4 bg-[#0b0f19] text-center text-xs text-slate-500 font-mono">
           <p>VendorShield AI &bull; Axiom: TinyFish researches; VendorShield decides &bull; Fail-closed audit support</p>
         </footer>
+        <Script src="https://tjstats.vercel.app/sdk.js" data-site="vendorshield" strategy="afterInteractive" />
       </body>
     </html>
   );

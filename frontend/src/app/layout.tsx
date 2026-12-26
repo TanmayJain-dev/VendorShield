@@ -5,8 +5,22 @@ import Link from 'next/link';
 import { ShieldCheck, UploadCloud, Layers, Cpu } from 'lucide-react';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://vendorshield-ai.vercel.app'),
   title: 'VendorShield AI | Pre-Payment Vendor Due Diligence',
-  description: 'Evidence-grounded accounts payable due-diligence platform powered by TinyFish. HackIIITD (Esya 26).',
+  description: 'Pre-payment compliance checks, GSTIN checksum audits, and fail-closed ITC risk screening.',
+  openGraph: {
+    type: 'website',
+    url: 'https://vendorshield-ai.vercel.app',
+    title: 'VendorShield | GST Due Diligence',
+    description: 'Pre-payment compliance checks, GSTIN checksum audits, and fail-closed ITC risk screening.',
+    images: [{ url: 'https://vendorshield-ai.vercel.app/og-image.png', width: 1200, height: 630, alt: 'VendorShield' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'VendorShield | GST Due Diligence',
+    description: 'Pre-payment compliance checks, GSTIN checksum audits, and fail-closed ITC risk screening.',
+    images: ['https://vendorshield-ai.vercel.app/og-image.png'],
+  },
 };
 
 export default function RootLayout({
